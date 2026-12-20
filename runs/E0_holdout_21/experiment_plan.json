@@ -1,0 +1,18 @@
+{
+  "hypothesis": "드롭아웃 0과 0.2의 학습 및 검증 결과를 비교한다",
+  "seed": 0,
+  "mode": "validate",
+  "training_videos": [
+    "03_NEON_측면.mp4",
+    "04_NEON_측면_카메라무빙.mp4",
+    "05_NEON_측면_일부가림.mp4",
+    "06_NEON_정면_고정.mp4",
+    "07_NEON_2인.mp4",
+    "08_NEON_측면_어두움.mp4"
+  ],
+  "validation_videos": [
+    "01_NEON_카메라무빙.mp4",
+    "02_NEON_거울모드_어린이.mp4"
+  ],
+  "dataset_sha256": "b61942ad8bdd36b70293985fd2f1ba8bd1a07a90e35490685055301e20008051"
+}

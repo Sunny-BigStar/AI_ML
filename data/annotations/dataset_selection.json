@@ -1,0 +1,36 @@
+{
+  "included_videos": [
+    "01_NEON_카메라무빙.mp4",
+    "02_NEON_거울모드_어린이.mp4",
+    "03_NEON_측면.mp4",
+    "04_NEON_측면_카메라무빙.mp4",
+    "05_NEON_측면_일부가림.mp4",
+    "06_NEON_정면_고정.mp4",
+    "07_NEON_2인.mp4",
+    "08_NEON_측면_어두움.mp4"
+  ],
+  "excluded_videos": [
+    {
+      "video": "unused/제외_NEON_3인.mp4",
+      "reason": "User judged movement too fast for this experiment (3-person video)"
+    }
+  ],
+  "unused_versions": [
+    {
+      "video": "unused/미사용_NEON_거울모드_어린이_버전1.mp4",
+      "reason": "Earlier edit of the same source as 02; user selected the later edit (02_NEON_거울모드_어린이.mp4)"
+    }
+  ],
+  "numbering": "Renumbered 01-08 on 2026-12-12 after excluding the 3-person video; see raw_videos/video_sources.csv old_id column",
+  "shared_internal_boundaries_frames": [
+    56,
+    83,
+    129,
+    157
+  ],
+  "fps": 30,
+  "audio_offsets_applied": false,
+  "action_5_end": "individual_video_end",
+  "decision_basis": "User confirmed the same Premiere markers (from video 01) apply to all included videos",
+  "caution": "Audio alignment measures editing position only; dancer transition timing was not measured"
+}

@@ -1,0 +1,33 @@
+{
+  "name": "E0_holdout_20",
+  "window_frames": 21,
+  "stride_frames": 1,
+  "label_position": "center",
+  "normalization": "hip_torso",
+  "hidden_sizes": [
+    512,
+    256,
+    128,
+    64,
+    32
+  ],
+  "activation": "relu",
+  "loss_function": "softmax_manual_cross_entropy",
+  "optimizer": "adam",
+  "dropout": 0.0,
+  "learning_rate": 0.001,
+  "batch_size": 10,
+  "epochs": 10,
+  "seeds": [
+    0
+  ],
+  "boundary_radius_frames": 3,
+  "missing_policy": "exclude_windows_with_missing_pose",
+  "evaluation": "fixed_holdout",
+  "validation_videos": [
+    "01_NEON_카메라무빙.mp4",
+    "02_NEON_거울모드_어린이.mp4"
+  ],
+  "checkpoint_selection": "last_epoch",
+  "device": "cpu"
+}

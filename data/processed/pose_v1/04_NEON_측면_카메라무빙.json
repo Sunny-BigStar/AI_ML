@@ -1,0 +1,25 @@
+{
+  "fingerprint": {
+    "video_sha256": "3977e731c2d92ef3361344f963e5a6c47ddc2acce13cd84e1528eeb2837c73fb",
+    "settings": {
+      "static_image_mode": false,
+      "model_complexity": 2,
+      "smooth_landmarks": true,
+      "enable_segmentation": false,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "mediapipe": "0.10.21",
+    "schema_version": 2
+  },
+  "quality": {
+    "video": "04_NEON_측면_카메라무빙.mp4",
+    "frames": 227,
+    "detected_frames": 226,
+    "detection_rate": 0.9955947136563876,
+    "missing_frames": [
+      161
+    ]
+  },
+  "note": "검출률은 정확도나 인물 추적 안정성을 보장하지 않습니다. 확인 이미지와 Viser로 점검하세요."
+}

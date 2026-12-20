@@ -1,0 +1,146 @@
+{
+  "videos": [
+    {
+      "video": "01_NEON_카메라무빙.mp4",
+      "total_frames": 227,
+      "usable_samples": 207,
+      "coverage": 0.9118942731277533,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        60
+      ]
+    },
+    {
+      "video": "02_NEON_거울모드_어린이.mp4",
+      "total_frames": 227,
+      "usable_samples": 206,
+      "coverage": 0.9074889867841409,
+      "class_counts": [
+        45,
+        27,
+        46,
+        28,
+        60
+      ]
+    },
+    {
+      "video": "03_NEON_측면.mp4",
+      "total_frames": 227,
+      "usable_samples": 207,
+      "coverage": 0.9118942731277533,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        60
+      ]
+    },
+    {
+      "video": "04_NEON_측면_카메라무빙.mp4",
+      "total_frames": 227,
+      "usable_samples": 186,
+      "coverage": 0.8193832599118943,
+      "class_counts": [
+        46,
+        27,
+        46,
+        22,
+        45
+      ]
+    },
+    {
+      "video": "05_NEON_측면_일부가림.mp4",
+      "total_frames": 224,
+      "usable_samples": 204,
+      "coverage": 0.9107142857142857,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        57
+      ]
+    },
+    {
+      "video": "06_NEON_정면_고정.mp4",
+      "total_frames": 225,
+      "usable_samples": 205,
+      "coverage": 0.9111111111111111,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        58
+      ]
+    },
+    {
+      "video": "07_NEON_2인.mp4",
+      "total_frames": 225,
+      "usable_samples": 205,
+      "coverage": 0.9111111111111111,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        58
+      ]
+    },
+    {
+      "video": "08_NEON_측면_어두움.mp4",
+      "total_frames": 229,
+      "usable_samples": 209,
+      "coverage": 0.9126637554585153,
+      "class_counts": [
+        46,
+        27,
+        46,
+        28,
+        62
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "video": "01_NEON_카메라무빙.mp4",
+      "pose_sha256": "ce4a911b665270ca8f82a3b556a5b7f18a67935a1216ed29b36716bcdb375da9"
+    },
+    {
+      "video": "02_NEON_거울모드_어린이.mp4",
+      "pose_sha256": "a4e1d74e42ac9d0c852123a9d79dd410efe20c809bbc451cbb7bd107ac42dc35"
+    },
+    {
+      "video": "03_NEON_측면.mp4",
+      "pose_sha256": "fb9c476c154ead89245535d5be36cabf6d1b2647a0e3d0198ff272c739b9de5b"
+    },
+    {
+      "video": "04_NEON_측면_카메라무빙.mp4",
+      "pose_sha256": "c165a000e4564bd18b78fd14039a2d36f32934c130da4b67feb2d9b572ab679d"
+    },
+    {
+      "video": "05_NEON_측면_일부가림.mp4",
+      "pose_sha256": "b9d0b6107e411707271b0d4df51fe9c6fd2bb7105c3f2b108f2e55556d531588"
+    },
+    {
+      "video": "06_NEON_정면_고정.mp4",
+      "pose_sha256": "8c55300adba4aa84bb61f71efd35b2b2b73221593a1c03ac3d6230ddccdeae6a"
+    },
+    {
+      "video": "07_NEON_2인.mp4",
+      "pose_sha256": "088df55bf96f915790d545cacde0a116419fca52d0f94045be4faa5f81323c3e"
+    },
+    {
+      "video": "08_NEON_측면_어두움.mp4",
+      "pose_sha256": "45be9ea562973bb4a19c9eabd79e76f5a1fb255553e5f348ee6f99fa3be03aca"
+    }
+  ],
+  "annotations_sha256": "a3900b6698f8a142e7ca0a9663371abd28531d715967435ecae63dc50dea6707",
+  "selection_sha256": "f1f31936e5a0953fd52e35e255603d179e572c6b40f65b167110d1fda54ed4fa",
+  "center_delay_seconds": 0.3333333333333333,
+  "note": "입력 길이 비교 시 공통 평가 프레임을 별도로 확인해야 합니다."
+}

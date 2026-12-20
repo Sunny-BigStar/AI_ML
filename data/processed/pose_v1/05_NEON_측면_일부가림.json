@@ -1,0 +1,23 @@
+{
+  "fingerprint": {
+    "video_sha256": "e2c5c37aef6236738b373f968a23b0ccd18399284caca16e7501d6601a455ec1",
+    "settings": {
+      "static_image_mode": false,
+      "model_complexity": 2,
+      "smooth_landmarks": true,
+      "enable_segmentation": false,
+      "min_detection_confidence": 0.5,
+      "min_tracking_confidence": 0.5
+    },
+    "mediapipe": "0.10.21",
+    "schema_version": 2
+  },
+  "quality": {
+    "video": "05_NEON_측면_일부가림.mp4",
+    "frames": 224,
+    "detected_frames": 224,
+    "detection_rate": 1.0,
+    "missing_frames": []
+  },
+  "note": "검출률은 정확도나 인물 추적 안정성을 보장하지 않습니다. 확인 이미지와 Viser로 점검하세요."
+}

@@ -1,0 +1,11 @@
+﻿id,edited_file,status,youtube_url,original_download,old_id,old_edited_file,conditions
+01,01_NEON_카메라무빙.mp4,used,https://www.youtube.com/shorts/TCTi_v4GRaY,TCTi_v4GRaY_premiere.mp4 (deleted),01,01_NEON_카메라무빙1.mp4,camera movement; on-screen 'Mirror mode'
+02,02_NEON_거울모드_어린이.mp4,used (edit version 2),https://www.youtube.com/shorts/NlQFDzP2Ggg,NlQFDzP2Ggg_premiere.mp4 (deleted),02,02_NEON_거울모드_어린이2.mp4,child dancer; mirror mode
+,unused/미사용_NEON_거울모드_어린이_버전1.mp4,unused (edit version 1 of 02),https://www.youtube.com/shorts/NlQFDzP2Ggg,NlQFDzP2Ggg_premiere.mp4 (deleted),02,02_NEON_거울모드_어린이1.mp4,superseded by edit version 2
+,unused/제외_NEON_3인.mp4,excluded,https://www.youtube.com/shorts/wzM3HLqN520,wzM3HLqN520_premiere.mp4 (deleted),03,03_NEON_3인1.mp4,3 people; user judged movement too fast
+03,03_NEON_측면.mp4,used,https://www.youtube.com/shorts/3BH5Ty3PIGA,3BH5Ty3PIGA_premiere.mp4 (deleted),04,04_NEON_측면1.mp4,side view; on-screen L/R marks
+04,04_NEON_측면_카메라무빙.mp4,used,https://www.youtube.com/shorts/Bhq4URtpzO8,Bhq4URtpzO8_premiere.mp4 (deleted),05,05_NEON_측면_카메라무빙1.mp4,side view; camera movement
+05,05_NEON_측면_일부가림.mp4,used,https://www.youtube.com/shorts/fu5BkaCkjhQ,fu5BkaCkjhQ_premiere.mp4 (deleted),06,06_NEON_측면_일부가림1.mp4,side view; partial occlusion; another person at frame edge
+06,06_NEON_정면_고정.mp4,used,https://www.youtube.com/shorts/h5qU1IjK7Ns,h5qU1IjK7Ns_premiere.mp4 (deleted),07,07_NEON_정면_고정1.mp4,front view; fixed camera; on-screen 'Mirrored'
+07,07_NEON_2인.mp4,used,https://www.youtube.com/shorts/dXI7H7sCSmw,dXI7H7sCSmw_premiere.mp4 (deleted),08,08_NEON_2인1.mp4,"2 people (second person small, behind); 'mirrored tutorial'"
+08,08_NEON_측면_어두움.mp4,used,https://www.youtube.com/shorts/IExLqNlTdS4,IExLqNlTdS4_premiere.mp4 (deleted),09,09_NEON_측면_어두움1.mp4,side view; dark purple lighting
