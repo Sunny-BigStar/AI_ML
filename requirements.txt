@@ -1,0 +1,7 @@
+# Verified environment: Python 3.9.25 (Windows), ai_ml_3
+torch==2.8.0
+numpy==1.26.4
+opencv-contrib-python==4.11.0.86
+mediapipe==0.10.21
+matplotlib==3.9.4
+pillow==11.3.0

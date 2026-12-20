@@ -1,0 +1,6 @@
+video,label,start_frame,end_frame_exclusive,fps,annotation_source,confirmation
+09_NEON_카메라무빙.mp4,action_1,0,52,30,user_visual_boundary_review,user_reviewed_after_predictions
+09_NEON_카메라무빙.mp4,action_2,52,92,30,user_visual_boundary_review,user_reviewed_after_predictions
+09_NEON_카메라무빙.mp4,action_3,92,133,30,user_visual_boundary_review,user_reviewed_after_predictions
+09_NEON_카메라무빙.mp4,action_4,133,156,30,user_visual_boundary_review,user_reviewed_after_predictions
+09_NEON_카메라무빙.mp4,action_5,156,221,30,user_visual_boundary_review,user_reviewed_after_predictions

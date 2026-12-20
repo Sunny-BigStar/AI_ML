@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+# 영상은 저장소에 넣지 않습니다.
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.webm
+results/

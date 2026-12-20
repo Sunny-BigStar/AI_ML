@@ -1,0 +1,37 @@
+{
+  "name": "C1_cnn1d_10",
+  "model_type": "cnn1d",
+  "mlp_reference_run": "E0_holdout_21",
+  "reference_input": {
+    "window_frames": 21,
+    "stride_frames": 1,
+    "label_position": "center",
+    "normalization": "hip_torso",
+    "boundary_radius_frames": 3,
+    "missing_policy": "exclude_windows_with_missing_pose"
+  },
+  "conv_channels": [
+    16,
+    32,
+    64
+  ],
+  "kernel_size": 3,
+  "hidden_size": 64,
+  "activation": "relu",
+  "dropout": 0.2,
+  "loss_function": "softmax_manual_cross_entropy",
+  "optimizer": "adam",
+  "learning_rate": 0.001,
+  "batch_size": 32,
+  "epochs": 10,
+  "seeds": [
+    0
+  ],
+  "evaluation": "fixed_holdout",
+  "validation_videos": [
+    "01_NEON_카메라무빙.mp4",
+    "02_NEON_거울모드_어린이.mp4"
+  ],
+  "checkpoint_selection": "last_epoch",
+  "device": "cpu"
+}
